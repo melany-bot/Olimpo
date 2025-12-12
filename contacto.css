@@ -1,0 +1,74 @@
+/* ---- Estilo general ---- */
+body {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    background: rgb(241, 216, 169);
+    color: rgb(17, 17, 16);
+}
+
+/* ---- Título principal ---- */
+h2 {
+    text-align: center;
+    margin-top: 30px;
+    font-size: 32px;
+    color: #1d1d1d;
+    letter-spacing: 1px;
+}
+
+/* ---- Subtítulo (lista de servicios) ---- */
+h3 {
+    max-width: 900px;
+    margin: 20px auto;
+    font-size: 18px;
+    line-height: 1.7;
+    background: #eeb36f;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0px 4px 10px rgba(0,0,0,0.1);
+}
+
+/* ---- Contenedor general de imágenes ---- */
+img {
+    display: block;
+    margin: 25px auto;
+    border-radius: 12px;
+    box-shadow: 0px 4px 10px rgba(0,0,0,0.15);
+}
+
+/* ---- Sección final ---- */
+section h1 {
+    text-align: center;
+    background: #222;
+    color: white;
+    padding: 15px;
+    margin-top: 40px;
+    font-size: 26px;
+    border-radius: 8px;
+    max-width: 600px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+nav{
+    background: #333;
+    padding: 10px 0;
+}
+
+nav ul{
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+}
+
+nav ul li a{
+    color: white;
+    text-decoration: none;
+    font-size: 20px;
+    font-weight: bold;
+}
+
+nav ul li a:hover{
+    color: #ffb381;
+}

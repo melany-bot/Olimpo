@@ -1,0 +1,117 @@
+/* --- ESTILOS GENERALES --- */
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body{
+    background: #f8c67a;
+    color: #333;
+    line-height: 1.6;
+    padding-bottom: 50px;
+}
+
+/* --- ENCABEZADO HERO --- */
+.hero{
+    background: linear-gradient(135deg, #ffb381, #ffd1b5);
+    padding: 50px 0;
+    text-align: center;
+    font-size: 60px;
+    font-weight: bold;
+    letter-spacing: 5px;
+    color: #333;
+}
+
+/* --- MENÚ DE NAVEGACIÓN --- */
+nav{
+    background: #333;
+    padding: 10px 0;
+}
+
+nav ul{
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+}
+
+nav ul li a{
+    color: white;
+    text-decoration: none;
+    font-size: 20px;
+    font-weight: bold;
+}
+
+nav ul li a:hover{
+    color: #ffb381;
+}
+
+/* --- SECCIONES GENERALES --- */
+section{
+    width: 90%;
+    max-width: 900px;
+    margin: 40px auto;
+    padding: 20px;
+    background: white;
+    border-radius: 12px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+section h2{
+    font-size: 28px;
+    margin-bottom: 10px;
+    color: #f57c00;
+}
+
+/* --- SOBRE NOSOTROS --- */
+.about img{
+    margin-top: 20px;
+    width: 100%;
+    max-width: 350px;
+    border-radius: 12px;
+    display: block;
+}
+
+/* --- PALETA DE COLORES --- */
+.palette-section img{
+    width: 100%;
+    border-radius: 12px;
+    margin-top: 15px;
+}
+
+/* --- TIPOS DE COLORES --- */
+.colors div{
+    background: #ffe8d6;
+    padding: 15px;
+    border-radius: 10px;
+    font-size: 18px;
+}
+
+/* --- ELEMENTOS DECORATIVOS --- */
+.decor p{
+    margin-bottom: 10px;
+    font-size: 18px;
+}
+
+/* --- IMÁGENES SUELTAS AL FINAL --- */
+img{
+    border-radius: 12px;
+    margin: 10px;
+}
+
+/* --- RESPONSIVE PARA CELULARES --- */
+@media (max-width: 600px)
+    .hero {
+        font-size: 40px;
+    }
+
+    nav ul{
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    nav ul li a{
+        font-size: 18px;
+    }

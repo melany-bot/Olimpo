@@ -1,0 +1,100 @@
+/* --- TÍTULOS PRINCIPALES --- */
+.hero{
+    background: linear-gradient(135deg, #ffb381, #ffd1b5);
+    padding: 50px 0;
+    text-align: center;
+    font-size: 60px;
+    font-weight: bold;
+    letter-spacing: 5px;
+    color: #333;
+}
+
+
+h3{
+    width: 90%;
+    max-width: 900px;
+    margin: 20px auto;
+    font-size: 20px;
+    line-height: 1.8;
+    background: #e7b889;
+    padding: 20px;
+    border-left: 5px solid #f57c00;
+    border-radius: 10px;
+    color: #444;
+}
+
+/* --- IMÁGENES DE SERVICIOS --- */
+body img{
+    display: block;
+    margin: 20px auto;
+    border-radius: 12px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+/* --- SECCIÓN FINAL --- */
+section h1{
+    text-align: center;
+    margin-top: 60px;
+    font-size: 35px;
+    color: #333;
+    font-weight: bold;
+    background: #fdd8b3;
+    padding: 20px;
+    border-radius: 12px;
+    width: 90%;
+    max-width: 900px;
+    margin-left: auto;
+    margin-right: auto;
+    box-shadow: 0 0 10px rgba(0,0,0,0.15);
+}
+
+/* --- FONDO GENERAL --- */
+body{
+    background: #fddba7;
+    font-family: Arial, Helvetica, sans-serif;
+}
+✔️ ¿Qué hace este CSS?
+Organiza el título "todos los servicios" para que se vea grande y centrado.
+
+Hace que la lista de servicios en <h3> se vea como una tarjeta elegante.
+
+Mejora las imágenes con bordes suaves y sombras.
+
+Embellece el título final "Todos los servicios que quieras".
+
+Si quieres, puedo:
+
+✅ Unir todos tus códigos HTML + CSS en una sola página lista para pegar
+o
+✅ Crear una página de Servicios totalmente diseñada y completa
+
+¿Quieres eso?
+
+nav{
+    background: #333;
+    padding: 10px 0;
+}
+
+nav ul{
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+}
+
+nav ul li a{
+    color: rgb(14, 10, 10);
+    text-decoration: none;
+    font-size: 20px;
+    font-weight: bold;
+}
+
+nav ul li a:hover{
+    color: #ffb381;
+}
+
+
+
+
+
+
